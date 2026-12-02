@@ -2,11 +2,11 @@ const skills = ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS",
 
 const projects = [
   {
-    title: "Application Tracker",
-    desc: "Full-stack app to track internship applications. Coming soon.",
+    title: "Job Tracker",
+    desc: "Full-stack app to track internship applications, with login, status board and filters.",
     stack: "Next.js, Supabase, Tailwind",
-    live: "#",
-    repo: "#",
+    live: "https://job-tracker-ruby-one.vercel.app",
+    repo: "https://github.com/anubhavbasnet/job-tracker",
   },
   {
     title: "Docs Q&A App",
@@ -38,10 +38,10 @@ export default function Home() {
           <a href="mailto:anubhavbasnet006@gmail.com" className="rounded-full bg-emerald-500 px-5 py-2 font-medium text-black">
             Email me
           </a>
-          <a href="https://github.com/YOUR_USERNAME" className="rounded-full border border-zinc-700 px-5 py-2">
+          <a href="https://github.com/anubhavbasnet" className="rounded-full border border-zinc-700 px-5 py-2">
             GitHub
           </a>
-          <a href="https://linkedin.com/in/YOUR_USERNAME" className="rounded-full border border-zinc-700 px-5 py-2">
+          <a href="https://www.linkedin.com/in/anubhav-basnet-b88851313/" className="rounded-full border border-zinc-700 px-5 py-2">
             LinkedIn
           </a>
         </div>
